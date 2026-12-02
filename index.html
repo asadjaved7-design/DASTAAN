@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DASTAAN — Haute Horlogerie &amp; Collector Timepieces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-diamond"></div>
+      <div class="preloader-brand">DASTAAN</div>
+      <div class="preloader-sub">Haute Horlogerie • Private Vault</div>
+      <div class="preloader-bar"><span id="preloaderFill"></span></div>
+    </div>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header id="navbar">
+    <a href="#top" class="brand-logo"><span class="logo-diamond"></span><span>DASTAAN</span></a>
+    <nav class="desktop-nav">
+      <ul>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#craftsmanship">Savoir-Faire</a></li>
+        <li><a href="#concierge">Private Concierge</a></li>
+        <li><a href="#credentials">Authenticity</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="https://wa.me/923134388228?text=Greetings%20DASTAAN%20Concierge%2C%20I%20would%20like%20to%20inquire%20about%20a%20luxury%20timepiece." target="_blank" rel="noopener" class="btn-luxury nav-btn">WhatsApp Desk</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <button class="drawer-close" id="drawerClose">&times;</button>
+    <a href="#collections" class="drawer-link">Collections</a>
+    <a href="#craftsmanship" class="drawer-link">Savoir-Faire</a>
+    <a href="#concierge" class="drawer-link">Private Concierge</a>
+    <a href="#credentials" class="drawer-link">Authenticity</a>
+    <a href="https://wa.me/923134388228?text=Hello%20DASTAAN%2C%20I%20want%20to%20order%20a%20luxury%20watch." target="_blank" rel="noopener" class="btn-luxury" style="margin-top:1.5rem;">Order on WhatsApp</a>
+  </div>
+
+  <section class="hero" id="top">
+    <div class="hero-backdrop" id="heroBackdrop"></div>
+    <div class="hero-vignette"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="eyebrow">Geneva • Dubai • Lahore Private Salon</span>
+        <h1>Every Second Writes a <span class="gold-text">DASTAAN</span>.</h1>
+        <p class="hero-lead">An exclusive sanctuary of certified Swiss mechanical icons, skeletonized tourbillons, and investment-grade collector timepieces—delivered with insured white-glove authentication.</p>
+        <div class="hero-cta-group">
+          <a href="#collections" class="btn-luxury">Explore the Vault</a>
+          <a href="https://wa.me/923134388228?text=Hello%20DASTAAN%20Concierge%2C%20I%20would%20like%20to%20order%20a%20luxury%20watch%20from%20your%20collection." target="_blank" rel="noopener" class="btn-outline">Order via WhatsApp</a>
+        </div>
+        <div class="hero-concierge-strip">
+          <span class="live-indicator"></span>
+          <span>DIRECT HOROLOGY CONCIERGE: <strong>+92 313 4388228</strong></span>
+        </div>
+      </div>
+      <aside class="hero-spotlight">
+        <div class="spotlight-label">Flagship Allocation • 2026</div>
+        <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=800&q=85" alt="Rolex Cosmograph Daytona 18k Gold" />
+        <div class="spotlight-meta">
+          <div><small>Rolex Genève</small><h3>Cosmograph Daytona 18k</h3></div>
+          <span class="spotlight-price">$42,800</span>
+        </div>
+      </aside>
+    </div>
+    <div class="scroll-indicator"><span>Scroll to Unveil</span><div class="scroll-track"></div></div>
+  </section>
+
+  <div class="maison-marquee">
+    <div class="marquee-inner">
+      <span>ROLEX GENÈVE <b>✦</b> PATEK PHILIPPE <b>✦</b> AUDEMARS PIGUET <b>✦</b> VACHERON CONSTANTIN <b>✦</b> OMEGA CO-AXIAL <b>✦</b> CARTIER PARIS <b>✦</b> RICHARD MILLE <b>✦</b></span>
+      <span>ROLEX GENÈVE <b>✦</b> PATEK PHILIPPE <b>✦</b> AUDEMARS PIGUET <b>✦</b> VACHERON CONSTANTIN <b>✦</b> OMEGA CO-AXIAL <b>✦</b> CARTIER PARIS <b>✦</b> RICHARD MILLE <b>✦</b></span>
+    </div>
+  </div>
+
+  <section class="collections-section" id="collections">
+    <div class="section-top reveal">
+      <div><span class="eyebrow">Curated Private Vault</span><h2 class="section-heading">Signature Timepieces</h2></div>
+      <div class="filter-bar">
+        <button class="filter-pill active" data-filter="all">All Vault (06)</button>
+        <button class="filter-pill" data-filter="chronograph">Chronographs</button>
+        <button class="filter-pill" data-filter="gold">18k Gold &amp; Dress</button>
+        <button class="filter-pill" data-filter="sport">Sport &amp; Diver</button>
+      </div>
+    </div>
+    <div class="watches-grid" id="watchesGrid">
+      <article class="watch-card reveal" data-category="chronograph">
+        <div class="card-badge">Vault Allocation</div>
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=900&q=85" alt="Rolex Cosmograph Daytona 18k" /><button class="quick-spec-btn" onclick="openWatchModal(0)">Inspect Calibre</button></div>
+        <div class="card-body">
+          <div class="card-maison">Rolex Genève</div><h3 class="card-title">Cosmograph Daytona 18k</h3>
+          <p class="card-summary">40mm 18ct Yellow Gold • Calibre 4131 Perpetual Chronograph • Black Cerachrom Bezel</p>
+          <div class="card-footer-meta"><span class="card-price">$42,800</span><span class="card-ref">REF. 126508</span></div>
+          <div class="card-cta-grid"><button class="btn-outline" onclick="openWatchModal(0)">Order On Site</button><a class="btn-luxury" href="https://wa.me/923134388228?text=Hello%20DASTAAN%2C%20I%20would%20like%20to%20order%20the%20Rolex%20Cosmograph%20Daytona%2018k%20(%2442%2C800)." target="_blank">WhatsApp Order</a></div>
+        </div>
+      </article>
+      <article class="watch-card reveal" data-category="gold">
+        <div class="card-badge">Collector Grail</div>
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85" alt="Patek Philippe Nautilus Moonphase Rose" /><button class="quick-spec-btn" onclick="openWatchModal(1)">Inspect Calibre</button></div>
+        <div class="card-body">
+          <div class="card-maison">Patek Philippe</div><h3 class="card-title">Nautilus Moonphase Rose</h3>
+          <p class="card-summary">40mm 18k Rose Gold • Self-Winding Calibre 240 PS IRM • Sapphire Exhibition Caseback</p>
+          <div class="card-footer-meta"><span class="card-price">$118,500</span><span class="card-ref">REF. 5712/1R</span></div>
+          <div class="card-cta-grid"><button class="btn-outline" onclick="openWatchModal(1)">Order On Site</button><a class="btn-luxury" href="https://wa.me/923134388228?text=Hello%20DASTAAN%2C%20I%20would%20like%20to%20order%20the%20Patek%20Philippe%20Nautilus%20Moonphase%20Rose%20(%24118%2C500)." target="_blank">WhatsApp Order</a></div>
+        </div>
+      </article>
+      <article class="watch-card reveal" data-category="sport">
+        <div class="card-badge">Master Chronometer</div>
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?auto=format&fit=crop&w=900&q=85" alt="Omega Seamaster 300M Sedna Gold" /><button class="quick-spec-btn" onclick="openWatchModal(2)">Inspect Calibre</button></div>
+        <div class="card-body">
+          <div class="card-maison">Omega Biel/Bienne</div><h3 class="card-title">Seamaster 300M Sedna™ Gold</h3>
+          <p class="card-summary">42mm Steel &amp; 18k Sedna Gold • Co-Axial Master Chronometer 8800 • Laser Ceramic Dial</p>
+          <div class="card-footer-meta"><span class="card-price">$13,400</span><span class="card-ref">REF. 210.22.42</span></div>
+          <div class="card-cta-grid"><button class="btn-outline" onclick="openWatchModal(2)">Order On Site</button><a class="btn-luxury" href="https://wa.me/923134388228?text=Hello%20DASTAAN%2C%20I%20would%20like%20to%20order%20the%20Omega%20Seamaster%20300M%20Sedna%20Gold%20(%2413%2C400)." target="_blank">WhatsApp Order</a></div>
+        </div>
+      </article>
+      <article class="watch-card reveal" data-category="chronograph">
+        <div class="card-badge">Le Brassus Icon</div>
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1622434641406-a158123450f9?auto=format&fit=crop&w=900&q=85" alt="Audemars Piguet Royal Oak Obsidian" /><button class="quick-spec-btn" onclick="openWatchModal(3)">Inspect Calibre</button></div>
+        <div class="card-body">
+          <div class="card-maison">Audemars Piguet</div><h3 class="card-title">Royal Oak Selfwinding Obsidian</h3>
+          <p class="card-summary">41mm Hand-Brushed Steel • Grande Tapisserie Black Dial • 70-Hour Power Reserve</p>
+          <div class="card-footer-meta"><span class="card-price">$54,900</span><span class="card-ref">REF. 15510ST</span></div>
+          <div class="card-cta-grid"><button class="btn-outline" onclick="openWatchModal(3)">Order On Site</button><a class="btn-luxury" href="https://wa.me/923134388228?text=Hello%20DASTAAN%2C%20I%20would%20like%20to%20order%20the%20Audemars%20Piguet%20Royal%20Oak%20Obsidian%20(%2454%2C900)." target="_blank">WhatsApp Order</a></div>
+        </div>
+      </article>
+      <article class="watch-card reveal" data-category="gold">
+        <div class="card-badge">Parisian Heritage</div>
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85" alt="Santos de Cartier Noir" /><button class="quick-spec-btn" onclick="openWatchModal(4)">Inspect Calibre</button></div>
+        <div class="card-body">
+          <div class="card-maison">Cartier Paris</div><h3 class="card-title">Santos de Cartier Noir</h3>
+          <p class="card-summary">39.8mm ADLC &amp; Gold Bezel • Calibre 1847 MC Automatic • QuickSwitch Alligator Strap</p>
+          <div class="card-footer-meta"><span class="card-price">$11,200</span><span class="card-ref">REF. WSSA0039</span></div>
+          <div class="card-cta-grid"><button class="btn-outline" onclick="openWatchModal(4)">Order On Site</button><a class="btn-luxury" href="https://wa.me/923134388228?text=Hello%20DASTAAN%2C%20I%20would%20like%20to%20order%20the%20Santos%20de%20Cartier%20Noir%20(%2411%2C200)." target="_blank">WhatsApp Order</a></div>
+        </div>
+      </article>
+      <article class="watch-card reveal" data-category="sport">
+        <div class="card-badge">Oyster Perpetual</div>
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?auto=format&fit=crop&w=900&q=85" alt="Rolex Submariner Date Rolesor" /><button class="quick-spec-btn" onclick="openWatchModal(5)">Inspect Calibre</button></div>
+        <div class="card-body">
+          <div class="card-maison">Rolex Genève</div><h3 class="card-title">Submariner Date Rolesor</h3>
+          <p class="card-summary">41mm Oystersteel &amp; 18k Yellow Gold • Calibre 3235 • 300m Depth Rating • Glidelock</p>
+          <div class="card-footer-meta"><span class="card-price">$18,600</span><span class="card-ref">REF. 126613LN</span></div>
+          <div class="card-cta-grid"><button class="btn-outline" onclick="openWatchModal(5)">Order On Site</button><a class="btn-luxury" href="https://wa.me/923134388228?text=Hello%20DASTAAN%2C%20I%20would%20like%20to%20order%20the%20Rolex%20Submariner%20Date%20Rolesor%20(%2418%2C600)." target="_blank">WhatsApp Order</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="craft-section" id="craftsmanship">
+    <div class="craft-grid">
+      <div class="craft-frame reveal">
+        <img src="https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?auto=format&fit=crop&w=1100&q=85" alt="Mechanical Tourbillon Escapement" />
+        <div class="craft-floating-badge"><strong>48-Point</strong><span>Swiss Horology Audit</span></div>
+      </div>
+      <div class="craft-narrative reveal">
+        <span class="eyebrow">The Savoir-Faire of DASTAAN</span>
+        <h2 class="section-heading">Architecture in <span class="gold-text">18-Karat Gold</span>.</h2>
+        <p>Every timepiece entering the DASTAAN vault undergoes microscopic amplitude testing, serial provenance verification, and ultrasonic case inspection by certified Swiss-trained horologists.</p>
+        <div class="craft-pillars">
+          <div class="pillar-item"><h4>01. Original Box &amp; Papers</h4><p>Complete factory presentation coffret, stamped warranty certificate, and chronological service dossier.</p></div>
+          <div class="pillar-item"><h4>02. Global Private Sourcing</h4><p>Seeking a discontinued reference? Our Geneva and Dubai desk locates rare allocations within 72 hours.</p></div>
+        </div>
+        <a href="https://wa.me/923134388228?text=Hello%20DASTAAN%20Concierge%2C%20I%20would%20like%20to%20request%20bespoke%20sourcing%20for%20a%20specific%20luxury%20watch." target="_blank" class="btn-luxury">Request Bespoke Sourcing</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="credentials-section" id="credentials">
+    <div class="credentials-grid reveal">
+      <div class="cred-box"><span class="cred-num">100%</span><h4>Certified Provenance</h4><p>Lifetime authenticity guarantee backed by documented serial registry verification.</p></div>
+      <div class="cred-box"><span class="cred-num">24/7</span><h4>WhatsApp Private Desk</h4><p>Direct live video inspection of your chosen timepiece via +92 313 4388228.</p></div>
+      <div class="cred-box"><span class="cred-num">Insured</span><h4>Armored Doorstep Delivery</h4><p>Fully insured, tamper-sealed courier dispatch across Pakistan &amp; UAE.</p></div>
+    </div>
+  </section>
+
+  <section class="concierge-section" id="concierge">
+    <div class="concierge-panel reveal">
+      <div class="concierge-info">
+        <span class="eyebrow">Private Acquisition Desk</span>
+        <h2 class="section-heading">Reserve Your Timepiece</h2>
+        <p>Complete the encrypted reservation form to lock your allocation on our website, or transmit your inquiry straight to our senior watch specialist on WhatsApp.</p>
+        <div class="hotline-card"><span>Direct WhatsApp &amp; Priority Line</span><a href="tel:+923134388228">+92 313 4388228</a></div>
+      </div>
+      <form class="luxury-form" id="conciergeForm">
+        <div class="form-field"><label for="clientName">Full Name</label><input type="text" id="clientName" placeholder="e.g., Muhammad Asad Javed" required /></div>
+        <div class="form-field"><label for="clientPhone">WhatsApp / Phone Number</label><input type="tel" id="clientPhone" placeholder="+92 300 0000000" required /></div>
+        <div class="form-field"><label for="watchSelect">Select Timepiece</label>
+          <select id="watchSelect">
+            <option value="Rolex Cosmograph Daytona 18k ($42,800)">Rolex Cosmograph Daytona 18k — $42,800</option>
+            <option value="Patek Philippe Nautilus Moonphase Rose ($118,500)">Patek Philippe Nautilus Moonphase Rose — $118,500</option>
+            <option value="Omega Seamaster 300M Sedna Gold ($13,400)">Omega Seamaster 300M Sedna™ Gold — $13,400</option>
+            <option value="Audemars Piguet Royal Oak Obsidian ($54,900)">Audemars Piguet Royal Oak Obsidian — $54,900</option>
+            <option value="Santos de Cartier Noir ($11,200)">Santos de Cartier Noir — $11,200</option>
+            <option value="Rolex Submariner Date Rolesor ($18,600)">Rolex Submariner Date Rolesor — $18,600</option>
+          </select>
+        </div>
+        <div class="form-field"><label for="clientCity">Delivery City &amp; Notes</label><textarea id="clientCity" rows="2" placeholder="City, preferred delivery date, or bespoke request"></textarea></div>
+        <div class="form-actions"><button type="submit" class="btn-outline">Order on Website</button><button type="button" class="btn-luxury" id="whatsappFormBtn">Order via WhatsApp</button></div>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-brand"><span class="logo-diamond"></span><span>DASTAAN</span></div>
+    <p>© 2026 DASTAAN Haute Horlogerie. Crafted for Collectors.</p>
+    <p>Concierge Line: <strong>+92 313 4388228</strong></p>
+  </footer>
+
+  <div class="modal-overlay" id="watchModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="closeModalBtn">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-image-box"><img id="modalImg" src="" alt="Selected Timepiece" /></div>
+        <div class="modal-details">
+          <span class="eyebrow" id="modalMaison">Maison</span>
+          <h3 id="modalTitle">Timepiece Name</h3>
+          <div class="modal-price-tag" id="modalPrice">$0</div>
+          <ul class="spec-list" id="modalSpecsList"></ul>
+          <form class="luxury-form" id="modalCheckoutForm">
+            <input type="text" id="modalClientName" placeholder="Your Full Name" required />
+            <input type="tel" id="modalClientPhone" placeholder="Your Phone / WhatsApp" required />
+            <div class="form-actions"><button type="submit" class="btn-outline">Confirm Website Order</button><a id="modalWhatsappBtn" href="#" target="_blank" class="btn-luxury">Order on WhatsApp</a></div>
+            <p class="form-status" id="modalStatus"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/923134388228?text=Greetings%20DASTAAN%20Concierge%2C%20I%20would%20like%20to%20order%20a%20luxury%20watch." target="_blank" class="whatsapp-float">
+    <span class="live-indicator"></span><span>WhatsApp Order • +92 313 4388228</span>
+  </a>
+  <script src="script.js"></script>
+</body>
+</html>
